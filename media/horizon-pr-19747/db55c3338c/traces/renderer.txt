@@ -1,0 +1,29 @@
+running 18 tests
+test post_chain::effect_image_size_tests::an_effect_image_claiming_a_huge_size_is_refused ... ok
+test post_chain::effect_image_size_tests::an_effect_image_still_decodes ... ok
+test post_chain::missing_resource_test::an_unregistered_missing_chain_stays_optional ... ok
+test post_chain::missing_resource_test::missing_registered_resource_is_diagnosed ... ok
+post-effect GPU: AdapterInfo { name: "NVIDIA GeForce GTX 1660 SUPER", vendor: 4318, device: 8644, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+test post_chain::tests::a_chain_draws_onto_the_frame ... ok
+test post_chain::tests::a_chain_is_read_like_postchainconfig ... ok
+post-effect GPU: AdapterInfo { name: "NVIDIA GeForce GTX 1660 SUPER", vendor: 4318, device: 8644, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+test post_chain::tests::a_chain_keeps_the_frame_upright ... ok
+post-effect GPU: AdapterInfo { name: "NVIDIA GeForce GTX 1660 SUPER", vendor: 4318, device: 8644, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+test post_chain::tests::a_chain_naming_an_unknown_shader_fails_once ... ok
+post-effect GPU: AdapterInfo { name: "NVIDIA GeForce GTX 1660 SUPER", vendor: 4318, device: 8644, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+test post_chain::tests::a_chain_runs_its_own_glsl ... ok
+post-effect GPU: AdapterInfo { name: "NVIDIA GeForce GTX 1660 SUPER", vendor: 4318, device: 8644, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+test post_chain::tests::a_pass_reads_the_frame_depth_as_it_is ... ok
+post-effect GPU: AdapterInfo { name: "NVIDIA GeForce GTX 1660 SUPER", vendor: 4318, device: 8644, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+test post_chain::tests::a_preloaded_archive_chain_arrives_compiled ... ok
+test post_chain::tests::blocks_are_packed_as_std140 ... ok
+test post_chain::tests::inputs_are_checked ... ok
+post-effect GPU: AdapterInfo { name: "NVIDIA GeForce GTX 1660 SUPER", vendor: 4318, device: 8644, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+test post_chain::tests::mod_chains_have_private_frame_parameters ... ok
+test post_chain::tests::shaders_validate ... ok
+test post_chain::tests::target_options_and_clear_colour ... ok
+post-effect GPU: AdapterInfo { name: "NVIDIA GeForce GTX 1660 SUPER", vendor: 4318, device: 8644, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+test post_chain::tests::vanilla_chains_load ... ok
+post-effect GPU: AdapterInfo { name: "NVIDIA GeForce GTX 1660 SUPER", vendor: 4318, device: 8644, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+test post_chain::tests::vanilla_chains_run ... ok
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 3630 filtered out; finished in 3.45s

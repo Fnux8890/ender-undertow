@@ -1,0 +1,460 @@
+{
+  "horizon": "db55c3338c789b38074a2e07e90150678281d9b6",
+  "undertow_source": "2dd5fa38480444ae8fdc4f3cb8eb8081507be0fa",
+  "undertow_proof_branch_base": "7d62f6b7d5b83c93c46a0d3c204b0dfd6ac1abb1",
+  "minecraft": "26.3",
+  "native_test_build": "Static native host with logging in the mod only. Unmodified Horizon game crates.",
+  "date": "2026-12-14",
+  "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+  "backend": "Vulkan",
+  "driver": "621.47",
+  "game_exe_sha256": "eebf027bce4b3f81799ddb69de552237add66c1ab0e266b5e5a29c9c2f4b24e5",
+  "datapack_sha256": "b80eeacab6a8a7363a16622d262ccd447c9a08ed97901296d758321ffeee29bb",
+  "focus_fsh_sha256": "a8a497cbd9bf1d8403dcc57503e1f936e2ed3674a6110a1b304bd77634388c2d",
+  "renderer_tests_passed": 18,
+  "undertow_tests_passed": 3,
+  "singleplayer": {
+    "off": {
+      "label": "Shaders off",
+      "export": {
+        "spec": {
+          "name": "scene",
+          "size": [
+            960,
+            540
+          ],
+          "fps": [
+            20,
+            1
+          ],
+          "frames": 145,
+          "format": "png_sequence",
+          "hud": true
+        },
+        "state": "finished",
+        "frames_written": 145,
+        "build": "0.1.0",
+        "gpu": "NVIDIA GeForce GTX 1660 SUPER"
+      },
+      "shader_log": [],
+      "mode": "survival",
+      "from_xyz": [
+        8.5,
+        30.0,
+        8.5
+      ],
+      "to_xyz": [
+        16.5,
+        30.0,
+        -6.5
+      ],
+      "signals": {
+        "grab": 23,
+        "close": 79,
+        "arrive": 85
+      },
+      "frames": {
+        "before": 10,
+        "grab": 61,
+        "active": 101,
+        "last_active": 118,
+        "dropped": 119,
+        "settled": 144
+      },
+      "request_range_inclusive": [
+        23,
+        118
+      ],
+      "first_omission": 119,
+      "active_params": [
+        1.0,
+        0.0,
+        79.0,
+        0.0
+      ],
+      "export_reply_unix_us": 1797233645978729,
+      "trace": "traces/off.csv"
+    },
+    "golden": {
+      "label": "Golden Hour 2.0.0",
+      "export": {
+        "spec": {
+          "name": "scene",
+          "size": [
+            960,
+            540
+          ],
+          "fps": [
+            20,
+            1
+          ],
+          "frames": 145,
+          "format": "png_sequence",
+          "hud": true
+        },
+        "state": "finished",
+        "frames_written": 145,
+        "build": "0.1.0",
+        "gpu": "NVIDIA GeForce GTX 1660 SUPER"
+      },
+      "shader_log": [
+        "shader pack golden_hour 2.0.0: Warm horizon, Glow, Colour grade in 234 ms"
+      ],
+      "mode": "survival",
+      "from_xyz": [
+        8.5,
+        30.0,
+        8.5
+      ],
+      "to_xyz": [
+        23.5,
+        30.0,
+        23.5
+      ],
+      "signals": {
+        "grab": 23,
+        "close": 79,
+        "arrive": 85
+      },
+      "frames": {
+        "before": 10,
+        "grab": 61,
+        "active": 101,
+        "last_active": 118,
+        "dropped": 119,
+        "settled": 144
+      },
+      "request_range_inclusive": [
+        23,
+        118
+      ],
+      "first_omission": 119,
+      "active_params": [
+        1.0,
+        0.0,
+        79.0,
+        0.0
+      ],
+      "export_reply_unix_us": 1797233680795079,
+      "trace": "traces/golden.csv"
+    },
+    "bloom": {
+      "label": "Wide warm bloom 1.0.0",
+      "export": {
+        "spec": {
+          "name": "scene",
+          "size": [
+            960,
+            540
+          ],
+          "fps": [
+            20,
+            1
+          ],
+          "frames": 145,
+          "format": "png_sequence",
+          "hud": true
+        },
+        "state": "finished",
+        "frames_written": 145,
+        "build": "0.1.0",
+        "gpu": "NVIDIA GeForce GTX 1660 SUPER"
+      },
+      "shader_log": [
+        "shader pack glowstone_proof 1.0.0: Wide warm bloom in 204 ms"
+      ],
+      "mode": "survival",
+      "from_xyz": [
+        8.5,
+        30.0,
+        8.5
+      ],
+      "to_xyz": [
+        16.5,
+        30.0,
+        10.5
+      ],
+      "signals": {
+        "grab": 23,
+        "close": 79,
+        "arrive": 85
+      },
+      "frames": {
+        "before": 10,
+        "grab": 61,
+        "active": 101,
+        "last_active": 118,
+        "dropped": 119,
+        "settled": 144
+      },
+      "request_range_inclusive": [
+        23,
+        118
+      ],
+      "first_omission": 119,
+      "active_params": [
+        1.0,
+        0.0,
+        79.0,
+        0.0
+      ],
+      "export_reply_unix_us": 1797233725875285,
+      "trace": "traces/bloom.csv"
+    }
+  },
+  "fixed_scene_gpu": {
+    "off": {
+      "changed_pixels_active": 12607,
+      "changed_pixels_after_drop": 0,
+      "hud_marker_rgb": [
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      "nonwhite_marker_pixels": [
+        0,
+        0,
+        0
+      ],
+      "changed_vs_off": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        320,
+        180
+      ],
+      "stages": [],
+      "frame_format": "Bgra8Unorm",
+      "marker_xywh": [
+        95,
+        42,
+        8,
+        8
+      ],
+      "marker_sample_xy": [
+        97,
+        45
+      ],
+      "params": [
+        1,
+        0.35,
+        12,
+        0
+      ],
+      "comparison": "Any RGB channel unequal. Each pixel counted once. One warm-up, then baseline, request, first omitted frame."
+    },
+    "golden": {
+      "changed_pixels_active": 13104,
+      "changed_pixels_after_drop": 0,
+      "hud_marker_rgb": [
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      "nonwhite_marker_pixels": [
+        0,
+        0,
+        0
+      ],
+      "changed_vs_off": [
+        18504,
+        20533,
+        18504
+      ],
+      "size": [
+        320,
+        180
+      ],
+      "stages": [
+        "Warm horizon",
+        "Glow",
+        "Colour grade"
+      ],
+      "frame_format": "Rgba16Float",
+      "marker_xywh": [
+        95,
+        42,
+        8,
+        8
+      ],
+      "marker_sample_xy": [
+        97,
+        45
+      ],
+      "params": [
+        1,
+        0.35,
+        12,
+        0
+      ],
+      "comparison": "Any RGB channel unequal. Each pixel counted once. One warm-up, then baseline, request, first omitted frame."
+    },
+    "bloom": {
+      "changed_pixels_active": 22531,
+      "changed_pixels_after_drop": 0,
+      "hud_marker_rgb": [
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      "nonwhite_marker_pixels": [
+        0,
+        0,
+        0
+      ],
+      "changed_vs_off": [
+        20338,
+        22830,
+        20338
+      ],
+      "size": [
+        320,
+        180
+      ],
+      "stages": [
+        "Wide warm bloom"
+      ],
+      "frame_format": "Rgba16Float",
+      "marker_xywh": [
+        95,
+        42,
+        8,
+        8
+      ],
+      "marker_sample_xy": [
+        97,
+        45
+      ],
+      "params": [
+        1,
+        0.35,
+        12,
+        0
+      ],
+      "comparison": "Any RGB channel unequal. Each pixel counted once. One warm-up, then baseline, request, first omitted frame."
+    },
+    "order": {
+      "changed_pixels_active": 1317,
+      "changed_pixels_after_drop": 0,
+      "hud_marker_rgb": [
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      "nonwhite_marker_pixels": [
+        0,
+        0,
+        0
+      ],
+      "changed_vs_off": [
+        40668,
+        41391,
+        40668
+      ],
+      "edge_red_y80_x96_to_102": [
+        [
+          0,
+          0,
+          0,
+          255,
+          255,
+          255,
+          255
+        ],
+        [
+          11,
+          55,
+          76,
+          131,
+          178,
+          207,
+          249
+        ],
+        [
+          0,
+          0,
+          0,
+          255,
+          255,
+          255,
+          255
+        ]
+      ],
+      "size": [
+        320,
+        180
+      ],
+      "stages": [
+        "Replace world with edge"
+      ],
+      "frame_format": "Rgba16Float",
+      "marker_xywh": [
+        95,
+        42,
+        8,
+        8
+      ],
+      "marker_sample_xy": [
+        97,
+        45
+      ],
+      "params": [
+        1,
+        0.35,
+        12,
+        0
+      ],
+      "comparison": "Any RGB channel unequal. Each pixel counted once. One warm-up, then baseline, request, first omitted frame."
+    }
+  }
+}

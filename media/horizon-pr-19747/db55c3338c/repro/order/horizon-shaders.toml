@@ -1,0 +1,8 @@
+schema = 1
+id = "edge_order"
+name = "Post order control"
+version = "1.0.0"
+api = "0.2"
+[[post]]
+file = "edge.wgsl"
+name = "Replace world with edge"

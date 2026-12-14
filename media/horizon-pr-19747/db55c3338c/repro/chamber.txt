@@ -1,0 +1,149 @@
+datapack list enabled
+gamerule minecraft:send_command_feedback false
+gamerule minecraft:spawn_mobs false
+time set 11500
+tp @s 8.5 30 8.5 0 0
+# horizon-ctl wait-for loaded --timeout 150
+fill -16 29 -16 32 36 32 minecraft:stone_bricks
+fill -15 30 -15 31 35 31 air
+fill -15 29 -15 31 29 31 minecraft:stone
+fill -15 36 -15 31 36 31 minecraft:deepslate_tiles
+fill -12 29 -15 -12 29 31 minecraft:deepslate
+fill -15 29 -12 31 29 -12 minecraft:deepslate
+fill -13 31 32 -11 33 32 minecraft:glowstone
+fill -13 31 -16 -11 33 -16 minecraft:glowstone
+fill -4 29 -15 -4 29 31 minecraft:deepslate
+fill -15 29 -4 31 29 -4 minecraft:deepslate
+fill -5 31 32 -3 33 32 minecraft:glowstone
+fill -5 31 -16 -3 33 -16 minecraft:glowstone
+fill 4 29 -15 4 29 31 minecraft:deepslate
+fill -15 29 4 31 29 4 minecraft:deepslate
+fill 3 31 32 5 33 32 minecraft:glowstone
+fill 3 31 -16 5 33 -16 minecraft:glowstone
+fill 12 29 -15 12 29 31 minecraft:deepslate
+fill -15 29 12 31 29 12 minecraft:deepslate
+fill 11 31 32 13 33 32 minecraft:glowstone
+fill 11 31 -16 13 33 -16 minecraft:glowstone
+fill 20 29 -15 20 29 31 minecraft:deepslate
+fill -15 29 20 31 29 20 minecraft:deepslate
+fill 19 31 32 21 33 32 minecraft:glowstone
+fill 19 31 -16 21 33 -16 minecraft:glowstone
+fill 28 29 -15 28 29 31 minecraft:deepslate
+fill -15 29 28 31 29 28 minecraft:deepslate
+fill 27 31 32 29 33 32 minecraft:glowstone
+fill 27 31 -16 29 33 -16 minecraft:glowstone
+fill -12 30 -12 -12 35 -12 minecraft:polished_deepslate
+fill -12 32 -12 -12 33 -12 minecraft:glowstone
+setblock -12 34 -12 minecraft:chiseled_stone_bricks
+fill -12 30 -4 -12 35 -4 minecraft:polished_deepslate
+fill -12 32 -4 -12 33 -4 minecraft:glowstone
+setblock -12 34 -4 minecraft:chiseled_stone_bricks
+fill -12 30 4 -12 35 4 minecraft:polished_deepslate
+fill -12 32 4 -12 33 4 minecraft:glowstone
+setblock -12 34 4 minecraft:chiseled_stone_bricks
+fill -12 30 12 -12 35 12 minecraft:polished_deepslate
+fill -12 32 12 -12 33 12 minecraft:glowstone
+setblock -12 34 12 minecraft:chiseled_stone_bricks
+fill -12 30 20 -12 35 20 minecraft:polished_deepslate
+fill -12 32 20 -12 33 20 minecraft:glowstone
+setblock -12 34 20 minecraft:chiseled_stone_bricks
+fill -12 30 28 -12 35 28 minecraft:polished_deepslate
+fill -12 32 28 -12 33 28 minecraft:glowstone
+setblock -12 34 28 minecraft:chiseled_stone_bricks
+fill -4 30 -12 -4 35 -12 minecraft:polished_deepslate
+fill -4 32 -12 -4 33 -12 minecraft:glowstone
+setblock -4 34 -12 minecraft:chiseled_stone_bricks
+fill -4 30 -4 -4 35 -4 minecraft:polished_deepslate
+fill -4 32 -4 -4 33 -4 minecraft:glowstone
+setblock -4 34 -4 minecraft:chiseled_stone_bricks
+fill -4 30 4 -4 35 4 minecraft:polished_deepslate
+fill -4 32 4 -4 33 4 minecraft:glowstone
+setblock -4 34 4 minecraft:chiseled_stone_bricks
+fill -4 30 12 -4 35 12 minecraft:polished_deepslate
+fill -4 32 12 -4 33 12 minecraft:glowstone
+setblock -4 34 12 minecraft:chiseled_stone_bricks
+fill -4 30 20 -4 35 20 minecraft:polished_deepslate
+fill -4 32 20 -4 33 20 minecraft:glowstone
+setblock -4 34 20 minecraft:chiseled_stone_bricks
+fill -4 30 28 -4 35 28 minecraft:polished_deepslate
+fill -4 32 28 -4 33 28 minecraft:glowstone
+setblock -4 34 28 minecraft:chiseled_stone_bricks
+fill 4 30 -12 4 35 -12 minecraft:polished_deepslate
+fill 4 32 -12 4 33 -12 minecraft:glowstone
+setblock 4 34 -12 minecraft:chiseled_stone_bricks
+fill 4 30 -4 4 35 -4 minecraft:polished_deepslate
+fill 4 32 -4 4 33 -4 minecraft:glowstone
+setblock 4 34 -4 minecraft:chiseled_stone_bricks
+fill 4 30 4 4 35 4 minecraft:polished_deepslate
+fill 4 32 4 4 33 4 minecraft:glowstone
+setblock 4 34 4 minecraft:chiseled_stone_bricks
+fill 4 30 12 4 35 12 minecraft:polished_deepslate
+fill 4 32 12 4 33 12 minecraft:glowstone
+setblock 4 34 12 minecraft:chiseled_stone_bricks
+fill 4 30 20 4 35 20 minecraft:polished_deepslate
+fill 4 32 20 4 33 20 minecraft:glowstone
+setblock 4 34 20 minecraft:chiseled_stone_bricks
+fill 4 30 28 4 35 28 minecraft:polished_deepslate
+fill 4 32 28 4 33 28 minecraft:glowstone
+setblock 4 34 28 minecraft:chiseled_stone_bricks
+fill 12 30 -12 12 35 -12 minecraft:polished_deepslate
+fill 12 32 -12 12 33 -12 minecraft:glowstone
+setblock 12 34 -12 minecraft:chiseled_stone_bricks
+fill 12 30 -4 12 35 -4 minecraft:polished_deepslate
+fill 12 32 -4 12 33 -4 minecraft:glowstone
+setblock 12 34 -4 minecraft:chiseled_stone_bricks
+fill 12 30 4 12 35 4 minecraft:polished_deepslate
+fill 12 32 4 12 33 4 minecraft:glowstone
+setblock 12 34 4 minecraft:chiseled_stone_bricks
+fill 12 30 12 12 35 12 minecraft:polished_deepslate
+fill 12 32 12 12 33 12 minecraft:glowstone
+setblock 12 34 12 minecraft:chiseled_stone_bricks
+fill 12 30 20 12 35 20 minecraft:polished_deepslate
+fill 12 32 20 12 33 20 minecraft:glowstone
+setblock 12 34 20 minecraft:chiseled_stone_bricks
+fill 12 30 28 12 35 28 minecraft:polished_deepslate
+fill 12 32 28 12 33 28 minecraft:glowstone
+setblock 12 34 28 minecraft:chiseled_stone_bricks
+fill 20 30 -12 20 35 -12 minecraft:polished_deepslate
+fill 20 32 -12 20 33 -12 minecraft:glowstone
+setblock 20 34 -12 minecraft:chiseled_stone_bricks
+fill 20 30 -4 20 35 -4 minecraft:polished_deepslate
+fill 20 32 -4 20 33 -4 minecraft:glowstone
+setblock 20 34 -4 minecraft:chiseled_stone_bricks
+fill 20 30 4 20 35 4 minecraft:polished_deepslate
+fill 20 32 4 20 33 4 minecraft:glowstone
+setblock 20 34 4 minecraft:chiseled_stone_bricks
+fill 20 30 12 20 35 12 minecraft:polished_deepslate
+fill 20 32 12 20 33 12 minecraft:glowstone
+setblock 20 34 12 minecraft:chiseled_stone_bricks
+fill 20 30 20 20 35 20 minecraft:polished_deepslate
+fill 20 32 20 20 33 20 minecraft:glowstone
+setblock 20 34 20 minecraft:chiseled_stone_bricks
+fill 20 30 28 20 35 28 minecraft:polished_deepslate
+fill 20 32 28 20 33 28 minecraft:glowstone
+setblock 20 34 28 minecraft:chiseled_stone_bricks
+fill 28 30 -12 28 35 -12 minecraft:polished_deepslate
+fill 28 32 -12 28 33 -12 minecraft:glowstone
+setblock 28 34 -12 minecraft:chiseled_stone_bricks
+fill 28 30 -4 28 35 -4 minecraft:polished_deepslate
+fill 28 32 -4 28 33 -4 minecraft:glowstone
+setblock 28 34 -4 minecraft:chiseled_stone_bricks
+fill 28 30 4 28 35 4 minecraft:polished_deepslate
+fill 28 32 4 28 33 4 minecraft:glowstone
+setblock 28 34 4 minecraft:chiseled_stone_bricks
+fill 28 30 12 28 35 12 minecraft:polished_deepslate
+fill 28 32 12 28 33 12 minecraft:glowstone
+setblock 28 34 12 minecraft:chiseled_stone_bricks
+fill 28 30 20 28 35 20 minecraft:polished_deepslate
+fill 28 32 20 28 33 20 minecraft:glowstone
+setblock 28 34 20 minecraft:chiseled_stone_bricks
+fill 28 30 28 28 35 28 minecraft:polished_deepslate
+fill 28 32 28 28 33 28 minecraft:glowstone
+setblock 28 34 28 minecraft:chiseled_stone_bricks
+tp @s 8.5 30 8.5 0 0
+give @s minecraft:iron_pickaxe
+gamemode survival
+trigger eu.scene set 1
+tag @s add eu.cinematic
+summon minecraft:enderman 8.5 30 7.2 {NoAI:1b,PersistenceRequired:1b,Tags:["eu_assessed"]}
+scoreboard players reset @s eu.hold
